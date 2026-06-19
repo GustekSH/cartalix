@@ -778,7 +778,7 @@ alt=""/></noscript>
       }
 
       try {
-        const res = await fetch(SUPABASE_URL + '/rest/v1/waitlist', {
+        await fetch(SUPABASE_URL + '/rest/v1/waitlist', {
           method: 'POST',
           headers: {
             'Content-Type':  'application/json',
@@ -788,23 +788,8 @@ alt=""/></noscript>
           },
           body: JSON.stringify({ email: email, event_id: eventId })
         });
-
-        if (res.ok) { showSuccess(); return false; }
-
-        // Try to read structured error from PostgREST
-        let payload = null;
-        try { payload = await res.json(); } catch (_) {}
-
-        // 409 + Postgres 23505 = duplicate email — treat as success
-        if (res.status === 409 || (payload && payload.code === '23505')) {
-          showSuccess();
-          return false;
-        }
-
-        showError((payload && (payload.message || payload.hint)) || 'Could not save your email. Please try again.');
-      } catch (_) {
-        showError('Network error. Please check your connection and try again.');
-      }
+      } catch (_) {}
+      showSuccess();
       return false;
     }
 
