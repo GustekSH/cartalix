@@ -1,0 +1,12 @@
+# https://cartalix.app/robots.txt
+# Tell search engines what to crawl on cartalix.app.
+
+User-agent: *
+Allow: /
+
+# Pages we don't want indexed
+Disallow: /unsubscribe.html
+Disallow: /apple-touch-icon.svg
+
+# Sitemap location
+Sitemap: https://cartalix.app/sitemap.xml

@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cartalix — The intelligent recovery hub for WooCommerce</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Meta Pixel — must be high in <head> per Meta best practice -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1530229772169135');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1530229772169135&ev=PageView&noscript=1"
+alt=""/></noscript>
+
+<!-- Umami analytics (privacy-friendly, no cookies) -->
+<script defer src="https://cloud.umami.is/script.js" data-website-id="4583af9d-efe9-4e81-bdf8-9c7d846fbf33"></script>
+<meta name="description" content="Cartalix is the AI-powered abandoned-cart recovery hub for WooCommerce. Recover 15-30% more revenue with hyper-personal emails sent at the moment intent is highest.">
+<meta name="keywords" content="WooCommerce abandoned cart, cart recovery, AI email recovery, ecommerce automation, WooCommerce plugin, cart abandonment, Cartalix">
+<link rel="canonical" href="https://cartalix.app/">
+
+<!-- Open Graph / Facebook / LinkedIn -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cartalix">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://cartalix.app/">
+<meta property="og:title" content="Cartalix — Boost WooCommerce revenue by 15-30%">
+<meta property="og:description" content="The AI-powered abandoned-cart recovery hub for WooCommerce. Drafts hyper-personal emails for every shopper and sends them at the moment intent is highest.">
+<meta property="og:image" content="https://cartalix.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Cartalix — intelligent recovery hub for WooCommerce">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cartalix — Boost WooCommerce revenue by 15-30%">
+<meta name="twitter:description" content="The AI-powered abandoned-cart recovery hub for WooCommerce. Set it once, recover quietly while you sleep.">
+<meta name="twitter:image" content="https://cartalix.app/og-image.png">
+<meta name="twitter:image:alt" content="Cartalix — intelligent recovery hub for WooCommerce">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='none'%3E%3Crect width='36' height='36' rx='9' fill='%233F44D1'/%3E%3Cpath d='M7 10h3.2a1.6 1.6 0 0 1 1.55 1.21L12.4 14h13.4a1.6 1.6 0 0 1 1.55 1.99l-1.7 6.8A1.6 1.6 0 0 1 24.1 24H13.6l-.4 1.6h11' stroke='%23FFFFFF' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='14.4' cy='28.6' r='1.5' fill='%23FFFFFF'/%3E%3Ccircle cx='23' cy='28.6' r='1.5' fill='%23FFFFFF'/%3E%3Cpath d='M19 16.5l.9 1.95 1.95.9-1.95.9L19 22.2l-.9-1.95-1.95-.9 1.95-.9L19 16.5z' fill='%236CE9A6'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="apple-touch-icon.svg?v=2">
+<meta name="theme-color" content="#3F44D1">
+<link rel="stylesheet" href="colors_and_type.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="hero" id="waitlist">
+    <div class="hero__inner">
+      <a href="#" class="brand hero-brand">
+        <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+          <rect width="36" height="36" rx="9" fill="#3F44D1"/>
+          <path d="M7 10h3.2a1.6 1.6 0 0 1 1.55 1.21L12.4 14h13.4a1.6 1.6 0 0 1 1.55 1.99l-1.7 6.8A1.6 1.6 0 0 1 24.1 24H13.6l-.4 1.6h11" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="14.4" cy="28.6" r="1.5" fill="#FFFFFF"/>
+          <circle cx="23" cy="28.6" r="1.5" fill="#FFFFFF"/>
+          <path d="M19 16.5l.9 1.95 1.95.9-1.95.9L19 22.2l-.9-1.95-1.95-.9 1.95-.9L19 16.5z" fill="#6CE9A6"/>
+        </svg>
+        <span>Cartalix</span>
+      </a>
+      <span class="t-eyebrow">For WooCommerce stores · early access</span>
+      <h1>Boost your <em>WooCommerce revenue by 15-30%</em> with intelligent abandoned cart recovery.</h1>
+      <p class="lede">
+        Cartalix drafts hyper-personal recovery emails for every shopper, sends them at the moment intent is highest, and quietly compounds your revenue while you sleep.
+      </p>
+
+      <div class="wl">
+        <form class="wl-form" id="wl1" onsubmit="return submitWaitlist(event, 'wl1')">
+          <input type="email" required placeholder="email@example.com" aria-label="Email address"/>
+          <button type="submit">Join waitlist</button>
+        </form>
+        <div class="wl-success" id="wl1-ok">
+          <div class="ic">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <b>You're on the list.</b>
+            We'll email you when your spot opens — usually within 1–2 weeks. No spam, ever.
+          </div>
+        </div>
+        <div class="wl-error" id="wl1-err" role="alert"></div>
+        </div>
+        <p class="wl-social-proof">
+          Free early access · No credit card · No spam
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="peek">
+    <div class="peek__inner">
+      <div class="peek-rotate" aria-hidden="true">
+        <span class="peek-rotate__eyebrow">📱 Rotate to view</span>
+        <div class="peek-rotate__visual">
+          <svg class="peek-rotate__arc peek-rotate__arc--left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+            <path d="M3 3v5h5"/>
+          </svg>
+          <div class="peek-rotate__phone">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="7" y="2" width="10" height="20" rx="2.5"/>
+              <line x1="10.5" y1="18.5" x2="13.5" y2="18.5"/>
+            </svg>
+          </div>
+          <svg class="peek-rotate__arc peek-rotate__arc--right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/>
+            <path d="M21 3v5h-5"/>
+          </svg>
+        </div>
+        <h3>Turn your phone sideways</h3>
+        <p>The Cartalix dashboard is built for wider screens. Rotate to landscape to see the full live preview.</p>
+      </div>
+      <div class="browser">
+        <div class="browser__bar">
+          <span class="browser__dot" style="background:#F04438"></span>
+          <span class="browser__dot" style="background:#F59E0B"></span>
+          <span class="browser__dot" style="background:#12B76A"></span>
+          <span class="browser__title">cartalix.app · Recovery dashboard</span>
+          <span class="browser__chip">UI preview</span>
+        </div>
+        <div class="browser__body">
+          <div class="peek-shell" aria-hidden="true">
+            <aside class="peek-sidebar">
+              <div class="peek-sb-brand">
+                <svg width="26" height="26" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <rect width="36" height="36" rx="9" fill="#3F44D1"/>
+                  <path d="M7 10h3.2a1.6 1.6 0 0 1 1.55 1.21L12.4 14h13.4a1.6 1.6 0 0 1 1.55 1.99l-1.7 6.8A1.6 1.6 0 0 1 24.1 24H13.6l-.4 1.6h11" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="14.4" cy="28.6" r="1.5" fill="#FFFFFF"/>
+                  <circle cx="23" cy="28.6" r="1.5" fill="#FFFFFF"/>
+                  <path d="M19 16.5l.9 1.95 1.95.9-1.95.9L19 22.2l-.9-1.95-1.95-.9 1.95-.9L19 16.5z" fill="#6CE9A6"/>
+                </svg>
+                <span>Cartalix</span>
+              </div>
+              <div class="peek-sb-store">
+                <div class="peek-sb-store__av">B</div>
+                <div>
+                  <div class="peek-sb-store__name">Brilliance Co.</div>
+                  <div class="peek-sb-store__sub">brilliance.co · live</div>
+                </div>
+                <span class="peek-sb-store__chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span>
+              </div>
+              <div class="peek-sb-group">Workspace</div>
+              <div class="peek-sb-item is-active">
+                <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg></span>
+                Recovery dashboard
+              </div>
+              <div class="peek-sb-item">
+                <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 14h8"/></svg></span>
+                Sequences
+                <span class="peek-sb-count">3 live</span>
+              </div>
+              <div class="peek-sb-item">
+                <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3a4 4 0 0 1 0 8"/></svg></span>
+                Customers
+              </div>
+              <div class="peek-sb-item">
+                <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 4 5-5"/></svg></span>
+                Analytics
+              </div>
+              <div class="peek-sb-group">Tools</div>
+              <div class="peek-sb-item">
+                <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M9 8l-3 4 3 4"/><path d="M15 8l3 4-3 4"/></svg></span>
+                Email builder
+              </div>
+              <div class="peek-sb-item">
+                <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8 2 2 0 1 1-2.8 2.8 1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5 2 2 0 1 1-4 0 1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3 2 2 0 1 1-2.8-2.8 1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1 2 2 0 1 1 0-4 1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8 2 2 0 1 1 2.8-2.8 1.7 1.7 0 0 0 1.8.3 1.7 1.7 0 0 0 1-1.5 2 2 0 1 1 4 0 1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3 2 2 0 1 1 2.8 2.8 1.7 1.7 0 0 0-.3 1.8 1.7 1.7 0 0 0 1.5 1 2 2 0 1 1 0 4 1.7 1.7 0 0 0-1.5 1z"/></svg></span>
+                Setup wizard
+              </div>
+              <div class="peek-sb-foot">
+                <div class="peek-sb-item">
+                  <span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8 2 2 0 1 1-2.8 2.8 1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5 2 2 0 1 1-4 0 1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3 2 2 0 1 1-2.8-2.8 1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1 2 2 0 1 1 0-4 1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8 2 2 0 1 1 2.8-2.8 1.7 1.7 0 0 0 1.8.3 1.7 1.7 0 0 0 1-1.5 2 2 0 1 1 4 0 1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3 2 2 0 1 1 2.8 2.8 1.7 1.7 0 0 0-.3 1.8 1.7 1.7 0 0 0 1.5 1 2 2 0 1 1 0 4 1.7 1.7 0 0 0-1.5 1z"/></svg></span>
+                  Settings
+                </div>
+              </div>
+            </aside>
+            <div class="peek-col">
+              <header class="peek-topbar">
+                <span class="peek-topbar__crumb">Brilliance Co.<span>/</span></span>
+                <span class="peek-topbar__title">Recovery dashboard</span>
+                <div class="peek-topbar__search">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                  <span>Search customers, carts…</span>
+                  <kbd>⌘K</kbd>
+                </div>
+                <button type="button" class="peek-topbar__btn" tabindex="-1" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>
+                </button>
+                <div class="peek-topbar__av">JS</div>
+              </header>
+              <main class="peek-main">
+                <div class="peek-page-head">
+                  <div>
+                    <h2>Recovery dashboard</h2>
+                    <p>What Cartalix recovered for Brilliance Co. — last 30 days. Updated 2 minutes ago.</p>
+                  </div>
+                  <div class="peek-page-actions">
+                    <span class="peek-app-btn peek-app-btn--secondary">Export CSV</span>
+                    <span class="peek-app-btn peek-app-btn--primary"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg> New sequence</span>
+                  </div>
+                </div>
+                <div class="peek-ai">
+                  <div class="peek-ai__ic" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"/><path d="M19 14l1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2z"/></svg>
+                  </div>
+                  <div class="peek-ai__body">
+                    <div class="peek-ai__row">
+                      <strong>Cartalix drafted a sequence for Anya</strong>
+                      <span class="peek-badge peek-badge--indigo">Drafted by Cartalix</span>
+                    </div>
+                    <p>Three emails over five days, tone matched to your store voice. The first lands in 45 minutes — review before it sends?</p>
+                  </div>
+                  <div class="peek-ai__actions">
+                    <span class="peek-app-btn peek-app-btn--secondary">Send as-is</span>
+                    <span class="peek-app-btn peek-app-btn--primary">Review draft <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></span>
+                  </div>
+                </div>
+                <div class="peek-metric-grid">
+                  <div class="peek-mcard">
+                    <div class="k">Recovered · 30d</div>
+                    <div class="n">$24,803</div>
+                    <div class="d pos">↑ 18.4% vs prior 30d</div>
+                    <div class="spark"><svg viewBox="0 0 200 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0 26 L20 24 L40 22 L60 18 L80 19 L100 14 L120 16 L140 10 L160 12 L180 6 L200 4" fill="none" stroke="#12B76A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  </div>
+                  <div class="peek-mcard">
+                    <div class="k">Open rate</div>
+                    <div class="n">62.1<sup>%</sup></div>
+                    <div class="d pos">↑ 4.2 pts</div>
+                    <div class="spark"><svg viewBox="0 0 200 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 L20 20 L40 21 L60 17 L80 18 L100 14 L120 15 L140 12 L160 10 L180 8 L200 6" fill="none" stroke="#3F44D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  </div>
+                  <div class="peek-mcard">
+                    <div class="k">Click rate</div>
+                    <div class="n">14.8<sup>%</sup></div>
+                    <div class="d pos">↑ 1.1 pts</div>
+                    <div class="spark"><svg viewBox="0 0 200 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24 L20 22 L40 23 L60 20 L80 19 L100 17 L120 16 L140 14 L160 13 L180 11 L200 10" fill="none" stroke="#3F44D1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  </div>
+                  <div class="peek-mcard">
+                    <div class="k">Carts at risk</div>
+                    <div class="n">1,284</div>
+                    <div class="d neu">— vs last week</div>
+                    <div class="spark"><svg viewBox="0 0 200 32" preserveAspectRatio="none" aria-hidden="true"><path d="M0 18 L20 19 L40 17 L60 18 L80 16 L100 17 L120 15 L140 16 L160 14 L180 15 L200 13" fill="none" stroke="#677488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                  </div>
+                </div>
+                <div class="peek-card">
+                  <div class="peek-card__head">
+                    <h3>Recent activity</h3>
+                    <span class="peek-badge peek-badge--slate">Live</span>
+                    <div class="right">
+                      <span class="peek-app-btn peek-app-btn--ghost">Filter</span>
+                      <span class="peek-app-btn peek-app-btn--ghost">View all</span>
+                    </div>
+                  </div>
+                  <table class="peek-table">
+                    <thead><tr><th>Customer</th><th>Cart</th><th>Status</th><th class="right">Last touch</th></tr></thead>
+                    <tbody>
+                      <tr>
+                        <td>
+                          <div class="peek-cell-name">
+                            <div class="av">AS</div>
+                            <div><b>Anya Sharma</b><div class="sub">anya@brilliance.co</div></div>
+                          </div>
+                        </td>
+                        <td><b>$248.00</b><div class="peek-cart-sub">3 items</div></td>
+                        <td><span class="peek-badge peek-badge--green"><span class="dot" style="background:var(--green-500)"></span>Recovered</span></td>
+                        <td class="right" style="color:var(--fg-2)">2h ago</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div class="peek-cell-name">
+                            <div class="av">ML</div>
+                            <div><b>Marco Liu</b><div class="sub">marco@indie.studio</div></div>
+                          </div>
+                        </td>
+                        <td><b>$59.00</b><div class="peek-cart-sub">1 item</div></td>
+                        <td><span class="peek-badge peek-badge--sky"><span class="dot" style="background:var(--sky-500)"></span>Sending 1/3</span></td>
+                        <td class="right" style="color:var(--fg-2)">in 12m</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div class="peek-cell-name">
+                            <div class="av">PI</div>
+                            <div><b>Priya Iyer</b><div class="sub">priya@maker.shop</div></div>
+                          </div>
+                        </td>
+                        <td><b>$1,204.00</b><div class="peek-cart-sub">5 items</div></td>
+                        <td><span class="peek-badge peek-badge--green"><span class="dot" style="background:var(--green-500)"></span>Recovered</span></td>
+                        <td class="right" style="color:var(--fg-2)">Yesterday</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div class="peek-cell-name">
+                            <div class="av">TR</div>
+                            <div><b>Tomás Rey</b><div class="sub">t.rey@formandco.com</div></div>
+                          </div>
+                        </td>
+                        <td><b>$179.00</b><div class="peek-cart-sub">2 items</div></td>
+                        <td><span class="peek-badge peek-badge--amber"><span class="dot" style="background:var(--amber-500)"></span>At risk</span></td>
+                        <td class="right" style="color:var(--fg-2)">— scheduled</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div class="peek-cell-name">
+                            <div class="av">HP</div>
+                            <div><b>Hana Park</b><div class="sub">hana@north.studio</div></div>
+                          </div>
+                        </td>
+                        <td><b>$612.00</b><div class="peek-cart-sub">4 items</div></td>
+                        <td><span class="peek-badge peek-badge--green"><span class="dot" style="background:var(--green-500)"></span>Recovered</span></td>
+                        <td class="right" style="color:var(--fg-2)">3d ago</td>
+                      </tr>
+                      <tr>
+                        <td>
+                          <div class="peek-cell-name">
+                            <div class="av">SA</div>
+                            <div><b>Sam Akande</b><div class="sub">sam@maker.shop</div></div>
+                          </div>
+                        </td>
+                        <td><b>$24.00</b><div class="peek-cart-sub">1 item</div></td>
+                        <td><span class="peek-badge peek-badge--red"><span class="dot" style="background:var(--red-500)"></span>Failed</span></td>
+                        <td class="right" style="color:var(--fg-2)">Bounced</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </main>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pillars">
+    <div class="pillars__inner">
+      <div class="pillars__head">
+        <span class="t-eyebrow">What you'll get</span>
+        <h2>Three quiet wins, working while you sleep.</h2>
+      </div>
+      <div class="pillars__grid">
+        <div class="pillar">
+          <div class="pillar__ic">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"/><path d="M19 14l1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2z"/></svg>
+          </div>
+          <h3>AI sequences, not templates</h3>
+          <p>Each email is drafted for the exact shopper, the exact items, in your store's exact voice. No mail-merge tokens, no canned copy.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar__ic">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Triggers tuned to intent</h3>
+          <p>Fire at the minute intent is highest — 45m, 24h, 3 days — based on the patterns Cartalix sees across thousands of stores.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar__ic">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9"/><polyline points="3 4 3 12 11 12"/></svg>
+          </div>
+          <h3>Set-and-forget reliability</h3>
+          <p>Once installed, Cartalix runs in the background. Pause, edit voice, or A/B test from one screen — never break a sequence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="how__inner">
+      <div class="how__head">
+        <span class="t-eyebrow">How it works</span>
+        <h2>From abandoned cart to recovered sale, in four quiet steps.</h2>
+        <p>Cartalix sits between WooCommerce and your customer's inbox — capturing intent, drafting the message, and following up until the cart comes back.</p>
+      </div>
+      <div class="how__grid">
+        <div class="how-step">
+          <div class="how-step__top">
+            <span class="how-step__num">01</span>
+            <div class="how-step__ic">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2l1.5 4.5h9L18 2"/><path d="M3 6h18l-2.4 10.2A2 2 0 0 1 16.65 18H7.35a2 2 0 0 1-1.95-1.8L3 6z"/><circle cx="9" cy="21" r="1.5"/><circle cx="16" cy="21" r="1.5"/></svg>
+            </div>
+          </div>
+          <h3>Detect</h3>
+          <p>Cartalix captures the shopper's email the moment they reach checkout — logged in or just typing into the billing field — and tracks every cart change in real time through WooCommerce hooks.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-step__top">
+            <span class="how-step__num">02</span>
+            <div class="how-step__ic">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+            </div>
+          </div>
+          <h3>Trigger</h3>
+          <p>A background scheduler quietly watches every cart. After 60 minutes of silence (you decide the window), the cart is flagged as abandoned and joins the recovery queue.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-step__top">
+            <span class="how-step__num">03</span>
+            <div class="how-step__ic">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3z"/><path d="M19 14l1 2 2 1-2 1-1 2-1-2-2-1 2-1 1-2z"/></svg>
+            </div>
+          </div>
+          <h3>Generate</h3>
+          <p>Cartalix's AI writes a unique email for that exact shopper — using their cart items, purchase history, and your store's tone. No mail-merge tokens, no canned copy.</p>
+        </div>
+        <div class="how-step">
+          <div class="how-step__top">
+            <span class="how-step__num">04</span>
+            <div class="how-step__ic">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </div>
+          </div>
+          <h3>Recover</h3>
+          <p>The email goes out through your best channel — Resend, SMTP, or wp_mail. Cartalix sends up to three follow-ups in the sequence and stops the second the order lands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="email-peek">
+    <div class="email-peek__inner">
+      <div class="email-peek__head">
+        <span class="t-eyebrow">What your customer sees</span>
+        <h2>Not a template — a real email, <em>written for this shopper.</em></h2>
+        <p>Cartalix generates every recovery email fresh: your store's voice, the exact items left behind, and a personal note that actually lands.</p>
+      </div>
+
+      <!-- Rotate prompt for portrait mobile (reuses peek-rotate styles) -->
+      <div class="peek-rotate ep-rotate" aria-hidden="true">
+        <span class="peek-rotate__eyebrow">📱 Rotate to view</span>
+        <div class="peek-rotate__visual">
+          <svg class="peek-rotate__arc peek-rotate__arc--left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+            <path d="M3 3v5h5"/>
+          </svg>
+          <div class="peek-rotate__phone">
+            <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="7" y="2" width="10" height="20" rx="2.5"/>
+              <line x1="10.5" y1="18.5" x2="13.5" y2="18.5"/>
+            </svg>
+          </div>
+          <svg class="peek-rotate__arc peek-rotate__arc--right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/>
+            <path d="M21 3v5h-5"/>
+          </svg>
+        </div>
+        <h3>Turn your phone sideways</h3>
+        <p>See the AI-generated recovery email exactly as your customer would — right in their inbox.</p>
+      </div>
+
+      <div class="browser ep-browser">
+        <div class="browser__bar">
+          <span class="browser__dot" style="background:#F04438"></span>
+          <span class="browser__dot" style="background:#F59E0B"></span>
+          <span class="browser__dot" style="background:#12B76A"></span>
+          <span class="browser__title">mail.google.com · Inbox</span>
+          <span class="browser__chip">Email preview</span>
+        </div>
+        <div class="browser__body">
+          <div class="mail-shell" aria-hidden="true">
+
+            <!-- Gmail-style sidebar nav -->
+            <aside class="mail-nav">
+              <div class="mail-compose">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                Compose
+              </div>
+              <div class="mail-nav-item mail-nav-item--active">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
+                Inbox
+                <span class="mail-nav-badge">3</span>
+              </div>
+              <div class="mail-nav-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                Starred
+              </div>
+              <div class="mail-nav-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Sent
+              </div>
+              <div class="mail-nav-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                Drafts
+                <span class="mail-nav-badge">2</span>
+              </div>
+            </aside>
+
+            <!-- Email list panel -->
+            <div class="mail-list">
+              <div class="mail-search">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+                <span>Search in mail</span>
+              </div>
+              <!-- Selected: recovery email from Noori Studio -->
+              <div class="mail-row mail-row--selected">
+                <div class="mail-row__av">N</div>
+                <div class="mail-row__info">
+                  <div class="mail-row__top">
+                    <span class="mail-row__from">Noori Studio</span>
+                    <span class="mail-row__time">3:42 PM</span>
+                  </div>
+                  <div class="mail-row__subject">Emma, you left a whole look behind 👖</div>
+                  <div class="mail-row__preview">Three pieces. One palette. All still waiting for you in your cart…</div>
+                </div>
+              </div>
+              <!-- Other ambient emails for context -->
+              <div class="mail-row mail-row--read">
+                <div class="mail-row__av mail-row__av--muted">N</div>
+                <div class="mail-row__info">
+                  <div class="mail-row__top">
+                    <span class="mail-row__from">Newsletter Digest</span>
+                    <span class="mail-row__time">10:31 AM</span>
+                  </div>
+                  <div class="mail-row__subject">This week in design</div>
+                </div>
+              </div>
+              <div class="mail-row mail-row--read">
+                <div class="mail-row__av mail-row__av--muted">S</div>
+                <div class="mail-row__info">
+                  <div class="mail-row__top">
+                    <span class="mail-row__from">Stripe</span>
+                    <span class="mail-row__time">Yesterday</span>
+                  </div>
+                  <div class="mail-row__subject">Your invoice for May is ready</div>
+                </div>
+              </div>
+              <div class="mail-row mail-row--read">
+                <div class="mail-row__av mail-row__av--muted">T</div>
+                <div class="mail-row__info">
+                  <div class="mail-row__top">
+                    <span class="mail-row__from">Team Updates</span>
+                    <span class="mail-row__time">Mon</span>
+                  </div>
+                  <div class="mail-row__subject">Design review notes</div>
+                </div>
+              </div>
+              <div class="mail-row mail-row--read">
+                <div class="mail-row__av mail-row__av--muted">L</div>
+                <div class="mail-row__info">
+                  <div class="mail-row__top">
+                    <span class="mail-row__from">LinkedIn</span>
+                    <span class="mail-row__time">Mon</span>
+                  </div>
+                  <div class="mail-row__subject">You have 3 new connection requests</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Email reading pane -->
+            <div class="mail-reading">
+              <div class="mail-reading__head">
+                <h3 class="mail-reading__subject">Emma, you left a whole look behind 👖</h3>
+                <div class="mail-reading__meta">
+                  <div class="mail-from-av" style="background:#2D6A4F">N</div>
+                  <div>
+                    <div class="mail-from-name">Noori Studio <span class="mail-from-addr">&lt;hello@nooristudio.com&gt;</span></div>
+                    <div class="mail-from-to">to me · Today, 3:42 PM</div>
+                  </div>
+                </div>
+              </div>
+              <div class="mail-reading__body">
+                <!-- HTML email template (simulated WooCommerce store email) -->
+                <div class="mail-tpl">
+                  <div class="mail-tpl__hdr" style="background:#1C2B3A">
+                    <span class="mail-tpl__logo">Noori Studio</span>
+                  </div>
+                  <div class="mail-tpl__content">
+                    <p class="mail-tpl__hi">Hi Emma,</p>
+                    <p>We noticed you put together something really cohesive — a sweater, a jacket, and jeans, all in that cool blue palette. These three pieces are still in your cart. Together they make a full outfit, which honestly doesn't happen that often.</p>
+                    <div class="mail-tpl__cart">
+                      <div class="mail-tpl__cart-row">
+                        <img class="mail-tpl__thumb" src="img/sweater.jpg" alt="Cobalt Ribbed Merino Sweater">
+                        <div class="mail-tpl__item-info">
+                          <div class="mail-tpl__item-name">Cobalt Ribbed Merino Sweater</div>
+                          <div class="mail-tpl__item-price">$89.00</div>
+                        </div>
+                      </div>
+                      <div class="mail-tpl__cart-row">
+                        <img class="mail-tpl__thumb" src="img/jacket.jpg" alt="Relaxed-Fit Denim Jacket">
+                        <div class="mail-tpl__item-info">
+                          <div class="mail-tpl__item-name">Relaxed-Fit Denim Jacket</div>
+                          <div class="mail-tpl__item-price">$129.00</div>
+                        </div>
+                      </div>
+                      <div class="mail-tpl__cart-row">
+                        <img class="mail-tpl__thumb" src="img/jeans.jpg" alt="High-Rise Straight Leg Jeans">
+                        <div class="mail-tpl__item-info">
+                          <div class="mail-tpl__item-name">High-Rise Straight Leg Jeans</div>
+                          <div class="mail-tpl__item-price">$79.00</div>
+                        </div>
+                      </div>
+                      <div class="mail-tpl__cart-total">Cart total: <strong>$297.00</strong></div>
+                    </div>
+                    <a class="mail-tpl__cta" style="background:#1C2B3A" tabindex="-1">Complete your order →</a>
+                  </div>
+                  <div class="mail-tpl__foot">
+                    Noori Studio &nbsp;·&nbsp; <a tabindex="-1">Unsubscribe</a> &nbsp;·&nbsp; <a tabindex="-1">View in browser</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="earlybird">
+    <div class="earlybird__inner">
+      <div class="earlybird__grid">
+        <div class="earlybird__badge">🎉 Early Bird Offer</div>
+        <h2 class="earlybird__title">Join the waitlist, lock in <em>30% off</em> for life.</h2>
+        <p class="earlybird__sub">Pricing launches with the product. Everyone on the waitlist gets a locked-in 30% discount on any plan — forever, not just the first month.</p>
+        <ul class="earlybird__perks">
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Free beta access — use Cartalix before anyone else
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            30% off any plan, locked in permanently
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            Direct line to the founder — shape what gets built
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            No credit card, no commitment — just your email
+          </li>
+        </ul>
+        <a href="#waitlist" class="btn btn-primary earlybird__cta">Claim your Early Bird spot →</a>
+        <p class="earlybird__note">Offer ends when the product launches publicly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="faq__inner">
+      <div class="faq__head">
+        <span class="t-eyebrow">FAQ</span>
+        <h2>The honest answers.</h2>
+      </div>
+      <details open>
+        <summary>Is the product live yet?</summary>
+        <p>No — Cartalix is in the validation stage. We're building it now and using the waitlist to gauge demand before we open the doors. Joining helps shape what ships first.</p>
+      </details>
+      <details>
+        <summary>What does "early access" actually get me?</summary>
+        <p>Everyone who joins the waitlist gets access to the beta, free PRO during beta, hands-on setup help from us, and a locked-in 30% discount on the first year of the PRO Annual plan.</p>
+      </details>
+      <details>
+        <summary>Will it work with my existing email tool?</summary>
+        <p>Cartalix is built specifically for WooCommerce abandoned-cart recovery — it doesn't replace your broadcast tool (Mailchimp, Klaviyo, etc.). It runs alongside them and handles only the recovery flow.</p>
+      </details>
+      <details>
+        <summary>How will my data be handled?</summary>
+        <p>Cart events only — never product data, customer addresses, or payment info. EU-hosted, GDPR-compliant, deleted on request. Full DPA available before you ever connect a store.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="final__inner">
+      <h2>Ready when Cartalix is?</h2>
+      <p>Drop your email. We'll only write when your spot opens — and when it does, setup takes about two minutes.</p>
+      <div class="wl">
+        <form class="wl-form" id="wl2" onsubmit="return submitWaitlist(event, 'wl2')">
+          <input type="email" required placeholder="email@example.com" aria-label="Email address"/>
+          <button type="submit">Join waitlist</button>
+        </form>
+        <div class="wl-success" id="wl2-ok">
+          <div class="ic">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <b>You're on the list.</b>
+            We'll email you when your spot opens — usually within 1–2 weeks.
+          </div>
+        </div>
+        <div class="wl-error" id="wl2-err" role="alert"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="ftr">
+    <div class="ftr__inner">
+      <span>© 2026 Cartalix · Built for WooCommerce</span>
+      <span><a href="mailto:info@cartalix.app">info@cartalix.app</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+    </div>
+  </footer>
+
+  <!-- Sticky CTA bar — appears after scrolling past hero -->
+  <div class="sticky-cta" id="stickyCta" aria-hidden="true">
+    <div class="sticky-cta__inner">
+      <span class="sticky-cta__text">Recover 15–30% of abandoned carts — automatically.</span>
+      <form class="sticky-cta__form" id="wl3" onsubmit="return submitWaitlist(event, 'wl3')">
+        <input type="email" required placeholder="your@email.com" aria-label="Email address"/>
+        <button type="submit">Join waitlist</button>
+      </form>
+      <div class="wl-success sticky-cta__success" id="wl3-ok">
+        <div class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+        <b>You're on the list!</b>
+      </div>
+      <div class="wl-error" id="wl3-err" role="alert"></div>
+    </div>
+  </div>
+
+  <script>
+    // ============================================================
+    // Cartalix waitlist — Supabase config
+    // Paste your project URL and the PUBLIC "anon" key below.
+    // Project Settings → API → Project URL + anon/public key.
+    // The anon key is safe in the browser; the table is protected
+    // by Row Level Security (see supabase/waitlist.sql).
+    // ============================================================
+    const SUPABASE_URL      = 'https://wmeuxnfgjqzgitwyfwwm.supabase.co';
+    const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndtZXV4bmZnanF6Z2l0d3lmd3dtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzgzMzk2MzgsImV4cCI6MjA5MzkxNTYzOH0.CrVE-1xFEtIuOBWZOAdJ08APwLtW9I-o1Ttos7Z20n0';
+
+    // Generate a UUID that we send to BOTH the browser Pixel and the
+    // server-side Conversions API (via Supabase). Meta dedupes by this id,
+    // so a lead is counted once even if both signals arrive.
+    function newEventId() {
+      try { if (crypto && crypto.randomUUID) return crypto.randomUUID(); } catch (_) {}
+      return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, (c) => {
+        const r = (Math.random() * 16) | 0;
+        return (c === 'x' ? r : (r & 0x3) | 0x8).toString(16);
+      });
+    }
+
+    async function submitWaitlist(e, id) {
+      e.preventDefault();
+      const form    = document.getElementById(id);
+      const ok      = document.getElementById(id + '-ok');
+      const errBox  = document.getElementById(id + '-err');
+      const button  = form.querySelector('button');
+      const input   = form.querySelector('input');
+      const email   = (input.value || '').trim().toLowerCase();
+
+      if (errBox) { errBox.textContent = ''; errBox.classList.remove('is-shown'); }
+      if (!email) return false;
+
+      const originalText = button.textContent;
+      button.disabled = true;
+      button.textContent = 'Joining…';
+
+      const eventId = newEventId();
+
+      const showSuccess = () => {
+        try { localStorage.setItem('cartalix-waitlist', email); } catch (_) {}
+        form.style.display = 'none';
+        ok.classList.add('is-shown');
+        // Conversion tracking — fired only on confirmed waitlist signup.
+        // eventID is shared with server-side Conversions API for dedup.
+        try {
+          if (window.fbq) window.fbq('track', 'Lead', {}, { eventID: eventId });
+        } catch (_) {}
+        try { if (window.umami) window.umami.track('waitlist_signup', { form: id }); } catch (_) {}
+      };
+      const showError = (msg) => {
+        if (errBox) {
+          errBox.textContent = msg;
+          errBox.classList.add('is-shown');
+        }
+        button.disabled = false;
+        button.textContent = originalText;
+      };
+
+      // Config not set? Fall back to local-only demo behaviour.
+      if (!SUPABASE_URL || SUPABASE_URL.includes('YOUR-PROJECT-REF')) {
+        showSuccess();
+        return false;
+      }
+
+      try {
+        const res = await fetch(SUPABASE_URL + '/rest/v1/waitlist', {
+          method: 'POST',
+          headers: {
+            'Content-Type':  'application/json',
+            'apikey':        SUPABASE_ANON_KEY,
+            'Authorization': 'Bearer ' + SUPABASE_ANON_KEY,
+            'Prefer':        'return=minimal'
+          },
+          body: JSON.stringify({ email: email, event_id: eventId })
+        });
+
+        if (res.ok) { showSuccess(); return false; }
+
+        // Try to read structured error from PostgREST
+        let payload = null;
+        try { payload = await res.json(); } catch (_) {}
+
+        // 409 + Postgres 23505 = duplicate email — treat as success
+        if (res.status === 409 || (payload && payload.code === '23505')) {
+          showSuccess();
+          return false;
+        }
+
+        showError((payload && (payload.message || payload.hint)) || 'Could not save your email. Please try again.');
+      } catch (_) {
+        showError('Network error. Please check your connection and try again.');
+      }
+      return false;
+    }
+
+    // If the visitor already submitted in this browser, keep the success state
+    try {
+      if (localStorage.getItem('cartalix-waitlist')) {
+        ['wl1','wl2','wl3'].forEach(id => {
+          const f = document.getElementById(id), o = document.getElementById(id+'-ok');
+          if (f && o) { f.style.display = 'none'; o.classList.add('is-shown'); }
+        });
+      }
+    } catch (_) {}
+
+    // Sticky CTA — show after scrolling past hero
+    (function() {
+      const bar  = document.getElementById('stickyCta');
+      const hero = document.querySelector('.hero');
+      if (!bar || !hero) return;
+      const io = new IntersectionObserver(([e]) => {
+        bar.classList.toggle('is-visible', !e.isIntersecting);
+        bar.setAttribute('aria-hidden', e.isIntersecting ? 'true' : 'false');
+      }, { threshold: 0.1 });
+      io.observe(hero);
+    })();
+
+    // Pricing toggle: Monthly / Annual
+    (function() {
+      const pricing = document.querySelector('.pricing');
+      if (!pricing) return;
+      const buttons = pricing.querySelectorAll('.pt-btn');
+      buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const billing = btn.dataset.billing;
+          pricing.dataset.billing = billing;
+          buttons.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('is-active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

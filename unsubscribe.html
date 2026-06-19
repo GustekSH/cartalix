@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Unsubscribe — Cartalix</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Manage your Cartalix waitlist subscription.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='none'%3E%3Crect width='36' height='36' rx='9' fill='%233F44D1'/%3E%3Cpath d='M7 10h3.2a1.6 1.6 0 0 1 1.55 1.21L12.4 14h13.4a1.6 1.6 0 0 1 1.55 1.99l-1.7 6.8A1.6 1.6 0 0 1 24.1 24H13.6l-.4 1.6h11' stroke='%23FFFFFF' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='14.4' cy='28.6' r='1.5' fill='%23FFFFFF'/%3E%3Ccircle cx='23' cy='28.6' r='1.5' fill='%23FFFFFF'/%3E%3Cpath d='M19 16.5l.9 1.95 1.95.9-1.95.9L19 22.2l-.9-1.95-1.95-.9 1.95-.9L19 16.5z' fill='%236CE9A6'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="apple-touch-icon.svg?v=2">
+<meta name="theme-color" content="#3F44D1">
+<link rel="stylesheet" href="colors_and_type.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="unsub">
+    <div class="unsub__card">
+      <a class="brand unsub__brand" href="index.html" aria-label="Cartalix">
+        <svg width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#3F44D1"/>
+          <path d="M7 10h3.2a1.6 1.6 0 0 1 1.55 1.21L12.4 14h13.4a1.6 1.6 0 0 1 1.55 1.99l-1.7 6.8A1.6 1.6 0 0 1 24.1 24H13.6l-.4 1.6h11" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="14.4" cy="28.6" r="1.5" fill="#FFFFFF"/>
+          <circle cx="23" cy="28.6" r="1.5" fill="#FFFFFF"/>
+          <path d="M19 16.5l.9 1.95 1.95.9-1.95.9L19 22.2l-.9-1.95-1.95-.9 1.95-.9L19 16.5z" fill="#6CE9A6"/>
+        </svg>
+        <span>Cartalix</span>
+      </a>
+
+      <h1 class="unsub__title" data-status>You're unsubscribed.</h1>
+      <p class="unsub__body" data-message>Your email has been removed from the Cartalix waitlist. You won't receive any further emails from us.</p>
+
+      <a class="btn btn-primary unsub__cta" href="index.html">Back to cartalix.app</a>
+
+      <div class="unsub__meta">© 2026 Cartalix · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></div>
+    </div>
+  </main>
+
+  <script>
+    (function() {
+      const params  = new URLSearchParams(window.location.search);
+      const status  = (params.get('status') || 'success').toLowerCase();
+      const email   = params.get('email') || '';
+      const titleEl = document.querySelector('[data-status]');
+      const msgEl   = document.querySelector('[data-message]');
+
+      const safeEmail = email
+        ? email.replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+        : '';
+      const emailHtml = safeEmail ? '<b>' + safeEmail + '</b>' : 'Your email';
+
+      const states = {
+        success:   {
+          title: "You're unsubscribed.",
+          body:  emailHtml + " has been removed from the Cartalix waitlist. You won't receive any further emails from us.",
+        },
+        already:   {
+          title: "You're already unsubscribed.",
+          body:  emailHtml + " has already been removed from the Cartalix waitlist. No further action needed.",
+        },
+        invalid:   {
+          title: "Invalid link.",
+          body:  "This unsubscribe link is malformed or has expired. If you'd like to opt out, just reply to your welcome email with the word UNSUBSCRIBE.",
+        },
+        forbidden: {
+          title: "Invalid link.",
+          body:  "This unsubscribe link is invalid. If you'd like to opt out, just reply to your welcome email with the word UNSUBSCRIBE.",
+        },
+        notfound:  {
+          title: "Subscription not found.",
+          body:  "We couldn't find a matching waitlist entry. You may already have been removed.",
+        },
+        error:     {
+          title: "Something went wrong.",
+          body:  "We couldn't process the request. Please reply to your welcome email and we'll handle it manually.",
+        },
+      };
+
+      const s = states[status] || states.error;
+      titleEl.textContent = s.title;
+      msgEl.innerHTML     = s.body;
+      document.title = s.title + ' — Cartalix';
+    })();
+  </script>
+</body>
+</html>
